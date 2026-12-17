@@ -74,6 +74,16 @@ const centers = [
     phone: "+91 8235159351",
     timing: "Mon – Sat : 8:00 AM – 4:00 PM",
     image: "/Images/centers/muzzfarpur.jpeg",
+  },
+  {
+    id: 7,
+    city: "Sikar",
+    name: "शाश्वत WELLNESS धाम –,बलिया",
+    address: "चिरैया मोड़ - बैरिया ,बलिया  उत्तर प्रदेश 221001",
+    phone: "+91 8887994521/ +91 9452374932",
+    timing: "Mon – Sat : 8:00 AM – 4:00 PM",
+    image: "/Images/centers/sikar.jpeg",
+
   }
 ];
 
